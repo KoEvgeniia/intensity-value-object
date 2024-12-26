@@ -1,11 +1,11 @@
 package ru.liga;
 
-import ru.liga.booking_app.model.dto.BookingDto;
-import ru.liga.booking_app.model.entity.HotelBooking;
-import ru.liga.booking_app.model.enums.Currency;
-import ru.liga.booking_app.model.enums.Gender;
-import ru.liga.booking_app.model.enums.TaxRate;
-import ru.liga.booking_app.model.service.HotelBookingService;
+import ru.liga.bookingapp.model.dto.BookingDto;
+import ru.liga.bookingapp.model.entity.HotelBooking;
+import ru.liga.bookingapp.model.enums.Currency;
+import ru.liga.bookingapp.model.enums.Gender;
+import ru.liga.bookingapp.model.enums.TaxRate;
+import ru.liga.bookingapp.service.HotelBookingService;
 
 import java.io.PrintStream;
 import java.nio.charset.StandardCharsets;

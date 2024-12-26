@@ -1,4 +1,4 @@
-package ru.liga.booking_app.model.dto;
+package ru.liga.bookingapp.model.dto;
 
 import lombok.Getter;
 import lombok.Setter;

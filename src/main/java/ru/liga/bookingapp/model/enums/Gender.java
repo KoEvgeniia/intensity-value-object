@@ -1,4 +1,4 @@
-package ru.liga.booking_app.model.enums;
+package ru.liga.bookingapp.model.enums;
 
 public enum Gender {
 

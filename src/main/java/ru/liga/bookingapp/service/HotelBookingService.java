@@ -1,8 +1,8 @@
-package ru.liga.booking_app.model.service;
+package ru.liga.bookingapp.service;
 
-import ru.liga.booking_app.model.dto.BookingDto;
-import ru.liga.booking_app.model.entity.HotelBooking;
-import ru.liga.booking_app.model.enums.Gender;
+import ru.liga.bookingapp.model.dto.BookingDto;
+import ru.liga.bookingapp.model.entity.HotelBooking;
+import ru.liga.bookingapp.model.enums.Gender;
 
 import java.math.BigDecimal;
 import java.math.RoundingMode;
@@ -10,8 +10,6 @@ import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 
 public class HotelBookingService {
-
-    private static final long MIN_DAYS_UNTIL_CHECKIN = 0;
 
     public BookingDto createBookingDto (
             HotelBooking booking,
@@ -32,7 +30,9 @@ public class HotelBookingService {
 
         // 3. Сколько дней до заезда
         long daysUntilCheckIn = ChronoUnit.DAYS.between(LocalDate.now(), booking.checkInDate());
-        daysUntilCheckIn = validateDaysUntilCheckIn(daysUntilCheckIn);
+        if (daysUntilCheckIn < 0) {
+            daysUntilCheckIn = 0;
+        }
         dto.setDaysUntilCheckIn(daysUntilCheckIn);
 
         // 4. Возраст гостя
@@ -61,13 +61,5 @@ public class HotelBookingService {
         dto.setTotalPriceInTargetCurrency(finalCostTargetRounded + " " + booking.targetCurrency());
 
         return dto;
-    }
-
-    private long validateDaysUntilCheckIn(long daysUntilCheckIn) {
-        if (daysUntilCheckIn < MIN_DAYS_UNTIL_CHECKIN) {
-            daysUntilCheckIn = MIN_DAYS_UNTIL_CHECKIN;
-        }
-
-        return daysUntilCheckIn;
     }
 }

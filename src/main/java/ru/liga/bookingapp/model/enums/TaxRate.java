@@ -1,4 +1,4 @@
-package ru.liga.booking_app.model.enums;
+package ru.liga.bookingapp.model.enums;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;

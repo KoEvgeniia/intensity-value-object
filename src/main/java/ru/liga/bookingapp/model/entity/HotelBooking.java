@@ -1,8 +1,8 @@
-package ru.liga.booking_app.model.entity;
+package ru.liga.bookingapp.model.entity;
 
-import ru.liga.booking_app.model.enums.Currency;
-import ru.liga.booking_app.model.enums.Gender;
-import ru.liga.booking_app.model.enums.TaxRate;
+import ru.liga.bookingapp.model.enums.Currency;
+import ru.liga.bookingapp.model.enums.Gender;
+import ru.liga.bookingapp.model.enums.TaxRate;
 
 import java.time.LocalDate;
 
