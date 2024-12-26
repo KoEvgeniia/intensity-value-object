@@ -1,4 +1,4 @@
-package ru.liga;
+package ru.liga.bookingapp;
 
 import ru.liga.bookingapp.model.dto.BookingDto;
 import ru.liga.bookingapp.model.entity.HotelBooking;
