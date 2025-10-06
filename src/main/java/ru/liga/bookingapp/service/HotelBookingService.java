@@ -4,12 +4,6 @@ import ru.liga.bookingapp.model.dto.BookingDto;
 import ru.liga.bookingapp.model.entity.BookingPeriod;
 import ru.liga.bookingapp.model.entity.HotelBooking;
 import ru.liga.bookingapp.model.entity.Visitor;
-import ru.liga.bookingapp.model.enums.Gender;
-
-import java.math.BigDecimal;
-import java.math.RoundingMode;
-import java.time.LocalDate;
-import java.time.temporal.ChronoUnit;
 
 public class HotelBookingService {
 
